@@ -12,8 +12,8 @@ if u.scheme != 'https' or not u.hostname or u.username or u.password or u.query 
     parser.error('Provide an HTTPS origin without path, port, or credentials')
 origin = 'https://' + u.hostname + u.path.rstrip('/')
 manifest = {
- '$schema':'https://developer.microsoft.com/json-schemas/teams/v1.19/MicrosoftTeams.schema.json',
- 'manifestVersion':'1.19','version':'1.0.0','id':'af56d7e4-3444-4a75-96bf-55451ebfae47',
+ '$schema':'https://developer.microsoft.com/json-schemas/teams/v1.25/MicrosoftTeams.schema.json',
+ 'manifestVersion':'1.25','version':'1.0.1','supportsChannelFeatures':'tier1','id':'af56d7e4-3444-4a75-96bf-55451ebfae47',
  'developer':{'name':'Klubba','websiteUrl':origin,'privacyUrl':origin+'/privacy.html','termsOfUseUrl':origin+'/terms.html'},
  'name':{'short':'Klubba beslut!','full':'Klubba beslut!'},
  'description':{'short':'Ett klubbslag i Teams-mötet.','full':'Spela ett animerat klubbslag tillsammans under ett Teams-möte.'},
