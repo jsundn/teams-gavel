@@ -13,12 +13,12 @@ if u.scheme != 'https' or not u.hostname or u.username or u.password or u.query 
 origin = 'https://' + u.hostname + u.path.rstrip('/')
 manifest = {
  '$schema':'https://developer.microsoft.com/json-schemas/teams/v1.25/MicrosoftTeams.schema.json',
- 'manifestVersion':'1.25','version':'1.0.1','supportsChannelFeatures':'tier1','id':'af56d7e4-3444-4a75-96bf-55451ebfae47',
+ 'manifestVersion':'1.25','version':'1.0.2','supportsChannelFeatures':'tier1','id':'af56d7e4-3444-4a75-96bf-55451ebfae47',
  'developer':{'name':'Klubba','websiteUrl':origin,'privacyUrl':origin+'/privacy.html','termsOfUseUrl':origin+'/terms.html'},
  'name':{'short':'Klubba beslut!','full':'Klubba beslut!'},
  'description':{'short':'Ett klubbslag i Teams-mötet.','full':'Spela ett animerat klubbslag tillsammans under ett Teams-möte.'},
  'icons':{'outline':'outline.png','color':'color.png'},'accentColor':'#5B5FC7',
- 'configurableTabs':[{'configurationUrl':origin+'/config.html','canUpdateConfiguration':False,'scopes':['groupchat','team'],'context':['meetingChatTab','meetingSidePanel','meetingStage']}],
+ 'configurableTabs':[{'configurationUrl':origin+'/config.html','canUpdateConfiguration':False,'scopes':['groupChat','team'],'context':['meetingChatTab','meetingSidePanel','meetingStage']}],
  'authorization':{'permissions':{'resourceSpecific':[{'name':'MeetingStage.Write.Chat','type':'Delegated'}, {'name':'LiveShareSession.ReadWrite.Chat','type':'Delegated'}, {'name':'LiveShareSession.ReadWrite.Group','type':'Delegated'}, {'name':'ChannelMeetingStage.Write.Group','type':'Delegated'}]}},
  'validDomains':[u.hostname]
 }
