@@ -1,0 +1,20 @@
+{
+  "name": "teams-gavel",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite --host 127.0.0.1",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "@microsoft/live-share": "1.4.2",
+    "@microsoft/teams-js": "2.35.0",
+    "@fluidframework/azure-client": "^1.0.0",
+    "fluid-framework": "^1.2.3",
+    "three": "0.169.0"
+  },
+  "devDependencies": {
+    "vite": "6.4.1"
+  }
+}

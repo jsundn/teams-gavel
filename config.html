@@ -1,0 +1,9 @@
+<!doctype html><html lang="sv"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><style>body{font:15px 'Segoe UI',sans-serif;color:#242424;margin:24px}</style></head><body><p>Lägg till Klubba beslut! i mötet.</p><script type="module">
+import * as teams from '@microsoft/teams-js';
+async function setup(){
+await teams.app.initialize();
+teams.pages.config.registerOnSaveHandler(async event=>{try{await teams.pages.config.setConfig({entityId:'gavel',contentUrl:new URL('./',location.href).href,suggestedDisplayName:'Klubba beslut!'});event.notifySuccess()}catch(e){event.notifyFailure('Kunde inte konfigurera appen.')}});
+await teams.pages.config.setValidityState(true);
+}
+setup().catch(console.error);
+</script></body></html>

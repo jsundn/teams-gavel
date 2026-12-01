@@ -1,0 +1,1 @@
+import{L as t,S as a,d as n,y as i}from"./childCommunication-Bd7FojtT.js";async function r(){await t(),a(async e=>{try{await i({entityId:"gavel",contentUrl:new URL("./",location.href).href,suggestedDisplayName:"Klubba beslut!"}),e.notifySuccess()}catch{e.notifyFailure("Kunde inte konfigurera appen.")}}),await n(!0)}r().catch(console.error);
